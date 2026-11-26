@@ -1,0 +1,136 @@
+{
+  "device": "cpu",
+  "threads": 1,
+  "batch_size": 1,
+  "latency_excludes": "image decoding, resize, storage I/O, model loading",
+  "mac_scope": "Conv2d and Linear multiply-accumulates; one MAC is not two FLOPs",
+  "domains": {
+    "histology": {
+      "teacher_parameters": 483144,
+      "student_parameters": 31944,
+      "routed_active_parameters": 32643,
+      "teacher_macs": 16909312,
+      "student_macs": 1128960,
+      "routed_macs": 1240112,
+      "all_experts_macs": 3497584,
+      "shared_parameters": 32529,
+      "shared_macs": 1128960,
+      "teacher_latency": {
+        "median_ms": 2.3053,
+        "p95_ms": 2.70468,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "student_latency": {
+        "median_ms": 3.9320000000000004,
+        "p95_ms": 4.51199,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "routed_latency": {
+        "median_ms": 4.459300000000001,
+        "p95_ms": 4.85004,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "all_experts_latency": {
+        "median_ms": 12.27385,
+        "p95_ms": 14.042285,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "shared_latency": {
+        "median_ms": 3.71795,
+        "p95_ms": 4.463365,
+        "repetitions": 200,
+        "warmup": 30
+      }
+    },
+    "cytology": {
+      "teacher_parameters": 482757,
+      "student_parameters": 31749,
+      "routed_active_parameters": 32448,
+      "teacher_macs": 16908928,
+      "student_macs": 1128768,
+      "routed_macs": 1239920,
+      "all_experts_macs": 3497584,
+      "shared_parameters": 32529,
+      "shared_macs": 1128768,
+      "teacher_latency": {
+        "median_ms": 2.1302,
+        "p95_ms": 2.3471949999999997,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "student_latency": {
+        "median_ms": 3.72985,
+        "p95_ms": 4.36905,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "routed_latency": {
+        "median_ms": 4.54225,
+        "p95_ms": 4.774274999999999,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "all_experts_latency": {
+        "median_ms": 11.78705,
+        "p95_ms": 12.845024999999998,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "shared_latency": {
+        "median_ms": 3.7395500000000004,
+        "p95_ms": 4.154059999999999,
+        "repetitions": 200,
+        "warmup": 30
+      }
+    },
+    "mri": {
+      "teacher_parameters": 482628,
+      "student_parameters": 31684,
+      "routed_active_parameters": 32383,
+      "teacher_macs": 16908800,
+      "student_macs": 1128704,
+      "routed_macs": 1239856,
+      "all_experts_macs": 3497584,
+      "shared_parameters": 32529,
+      "shared_macs": 1128704,
+      "teacher_latency": {
+        "median_ms": 2.3159,
+        "p95_ms": 2.973049999999999,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "student_latency": {
+        "median_ms": 3.9025499999999997,
+        "p95_ms": 4.741015,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "routed_latency": {
+        "median_ms": 4.47715,
+        "p95_ms": 5.261934999999999,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "all_experts_latency": {
+        "median_ms": 14.1766,
+        "p95_ms": 23.083605,
+        "repetitions": 200,
+        "warmup": 30
+      },
+      "shared_latency": {
+        "median_ms": 5.93615,
+        "p95_ms": 6.886145,
+        "repetitions": 200,
+        "warmup": 30
+      }
+    }
+  },
+  "router_parameters": 699,
+  "student_bank_parameters": 95377,
+  "teacher_bank_parameters": 1448529,
+  "routed_resident_parameters": 96076
+}

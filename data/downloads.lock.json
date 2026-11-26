@@ -1,0 +1,47 @@
+{
+  "retrieved_date": "2026-11-26",
+  "mri_revision": "daac24f9597236b45837d82f7eb9c9ad1f8c60c8",
+  "sipakmed_mirror_version": 1,
+  "original_sources": {
+    "histology": "https://doi.org/10.5281/zenodo.53169",
+    "cytology": "https://www.cs.uoi.gr/~marina/sipakmed.html",
+    "mri": "https://huggingface.co/datasets/Falah/Alzheimer_MRI"
+  },
+  "downloads": [
+    {
+      "file": "kather5000.zip",
+      "url": "https://zenodo.org/records/53169/files/Kather_texture_2016_image_tiles_5000.zip?download=1",
+      "bytes": 258098431,
+      "sha256": "936d0b95ae0f04f1f7b18a2b7e8c55776c3e887d102f645bcee752d1a6626a32",
+      "md5": "0ddbebfc56344752028fda72602aaade"
+    },
+    {
+      "file": "sipakmed-crops-v1.zip",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/akshaykrishnan/sipakmed5?datasetVersionNumber=1",
+      "bytes": 422667346,
+      "sha256": "5e9984aeeeb88852e13d1f25245cbdca6ed7a6d2282651fffdca15b0943db50c",
+      "md5": "a13217dcc782d10fb49c8ae67f58ee66"
+    },
+    {
+      "file": "mri-README.md",
+      "url": "https://huggingface.co/datasets/Falah/Alzheimer_MRI/resolve/daac24f9597236b45837d82f7eb9c9ad1f8c60c8/README.md",
+      "bytes": 2130,
+      "sha256": "55edea7f82592846e63e39fdbebb74af01666b91f58ff49533b4a8335190d7b4",
+      "md5": "39d3847d4c420585cc9ac9f0e3486b4d"
+    },
+    {
+      "file": "mri-test-00000-of-00001-44110b9df98c5585.parquet",
+      "url": "https://huggingface.co/datasets/Falah/Alzheimer_MRI/resolve/daac24f9597236b45837d82f7eb9c9ad1f8c60c8/data/test-00000-of-00001-44110b9df98c5585.parquet",
+      "bytes": 5645961,
+      "sha256": "35439152496cb6f6b76df442fde831177a4aa78a82295ff977ad5974952ece81",
+      "md5": "4015098927964b65525eaef48641ceee"
+    },
+    {
+      "file": "mri-train-00000-of-00001-c08a401c53fe5312.parquet",
+      "url": "https://huggingface.co/datasets/Falah/Alzheimer_MRI/resolve/daac24f9597236b45837d82f7eb9c9ad1f8c60c8/data/train-00000-of-00001-c08a401c53fe5312.parquet",
+      "bytes": 22643887,
+      "sha256": "b3b247af61f36fb8499f9243fed844dbc4f90a72395e276ac966bda1fb1ce071",
+      "md5": "e147b6bbd6f58d7bb03787cf8ac70d6a"
+    }
+  ]
+}

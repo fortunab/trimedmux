@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77", "packaging>=24.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trimed-mux"
+version = "1.0.0"
+description = "Reproducible domain routing, distillation, and federated simulation for three medical image benchmarks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Diogen Babuc"}, {name = "Teodor-Florin Fortiș"}]
+dependencies = ["torch>=2.2", "numpy>=1.26", "pandas>=2.1", "Pillow>=10", "pyarrow>=14", "PyYAML>=6", "requests>=2.31", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[project.scripts]
+trimed-mux = "trimed_mux.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

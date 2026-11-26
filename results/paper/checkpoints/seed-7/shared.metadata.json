@@ -1,0 +1,10 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 7,
+  "epoch": 23,
+  "mode": "shared",
+  "complete": true,
+  "train_seconds": 263.4444845999824,
+  "checkpoint_sha256": "e0cfe34f25fb99019adf38c72943d76e964aa0d81b1272e9f508b3e4f855b8c6",
+  "state_tensor_bytes": 130116
+}

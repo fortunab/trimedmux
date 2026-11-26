@@ -1,0 +1,13 @@
+* text=auto eol=lf
+# Preserve archival bytes used by the experiment signatures and generated-file audit.
+src/trimed_mux/*.py -text
+results/** -text
+paper/generated/*.tex -text
+paper/*.cls -text
+paper/*.bst -text
+third_party/** -text
+*.png binary
+*.pdf binary
+*.pt binary
+*.gz binary
+*.zip binary

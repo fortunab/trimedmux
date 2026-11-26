@@ -1,0 +1,19 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 43,
+  "round": 23,
+  "mode": "fedkd",
+  "domain": "cytology",
+  "complete": true,
+  "train_seconds": 104.1872881000163,
+  "communication_bytes": 38343360,
+  "client_sizes": [
+    633,
+    233,
+    269,
+    585,
+    703
+  ],
+  "checkpoint_sha256": "4616f7f5de5ef12afb1bd81eb5c2614ce6010f44774e3591bb62f5b8f988a2f9",
+  "state_tensor_bytes": 159764
+}

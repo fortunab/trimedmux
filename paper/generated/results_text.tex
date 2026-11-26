@@ -1,0 +1,23 @@
+% Generated from checked measurement files. Do not edit numbers manually.
+\subsection{Predictive Utility and Routing}
+Table~\ref{tab:clean} reports all centralized controls. Relative to identical label-only students, full distillation changes mean accuracy by -1.10, -1.51, -11.17 percentage points for histology, cytology, and MRI, respectively. Adding feature matching to logit-only KD changes accuracy by -0.90, +0.08, -0.44 points. The label-only students are stronger at this operating point; adding a teacher is not justified by accuracy alone. The shared encoder changes macro-F1 relative to separate label-only students by -5.81, -2.91, -8.71 points, so representation sharing and routing should be treated as separate design choices.
+
+The image router's clean domain accuracies are 98.47, 98.77, 100.00\%, in the same domain order. Hard routing changes full-KD task accuracy by -1.07, -0.98, +0.00 points relative to oracle dispatch. This measures the cost of inferred domain identity; it does not demonstrate cross-domain diagnostic transfer.
+
+\subsection{Adversarial Stress Tests}
+Table~\ref{tab:attacks} and Fig.~\ref{fig:attacks} report measured accuracies under the specified attacks. Full-KD expert FGSM accuracy is 9.50, 3.93, 0.10\%; PGD-10 accuracy is 0.43, 0.00, 0.00\% for histology, cytology, and MRI, respectively. These are accuracies over the complete test sets, including initially incorrect images. The joint router--expert attack also evaluates routing failures. Distillation and sparse execution alone do not establish adversarial protection, and retention ratios are not used as robustness guarantees.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/attack_accuracy.pdf}
+\caption{Accuracy on clean images and under FGSM or ten-step PGD at $\epsilon=0.03$. Error bars show sample standard deviation across three optimization seeds on one fixed split.}
+\label{fig:attacks}
+\end{figure}
+
+\subsection{Federation and Resource Trade-offs}
+Table~\ref{tab:federated} compares the same distillation objective under balanced and label-skewed clients. Skew changes accuracy by -24.97, -3.23, +1.48 percentage points for histology, cytology, and MRI, respectively, relative to balanced allocation. The corresponding macro-F1 changes are -30.00, -3.98, -7.22 points; MRI's small accuracy increase therefore coexists with worse class-balanced performance. The centralized reference in Table~\ref{tab:clean} uses a persistent AdamW optimizer, whereas local AdamW state is reset each federated round; centralized--federated gaps therefore combine optimization and partition effects. Neither simulated allocation is evidence of inter-hospital robustness.
+
+The three student experts contain 95,377 inference parameters in total; including the router gives 96,076 resident parameters, compared with 1,448,529 for the teacher bank. Student parameter counts are about \ParameterRatio{} times smaller per task. The shared-encoder control has 32,529 parameters in total and a smaller resident footprint than the bank, with its utility reported in Table~\ref{tab:clean}. Table~\ref{tab:resources} separates storage from arithmetic and latency. Routed inference is slower than the teacher for Histology, Cytology, MRI, showing that lower MACs do not necessarily reduce CPU latency. Executing every student for a dense joint distribution costs additional computation; all timing distributions, including that control, are included in the artifacts.
+
+One complete label-skewed federated run across all three domains transmits 109.82 MiB in the defined tensor-only accounting. A teacher-sized FP32 payload at the same participation and round counts would be \TrafficRatio{} times larger. This is a size comparison, not an observed convergence or network-speed gain; initial teacher distribution and infrastructure costs are outside the accounting.
+

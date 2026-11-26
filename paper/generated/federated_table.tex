@@ -1,0 +1,21 @@
+% Generated from checked measurement files. Do not edit numbers manually.
+\begin{table}[t]
+\centering
+\caption{Federated full-KD experts, five clients and 24 rounds. Utility is mean $\pm$ sample SD over three seeds. MiB is the total bidirectional FP32 student-plus-projector payload for one complete run, including rounds after the selected checkpoint.}
+\label{tab:federated}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrr}
+\toprule
+Domain & Client allocation & Accuracy & Macro-F1 & MiB/run \\
+\midrule
+Histology & Balanced & $62.87\!\pm\!2.81$ & $60.91\!\pm\!2.85$ & 36.75 \\
+ & Dirichlet 0.3 & $37.90\!\pm\!6.12$ & $30.92\!\pm\!8.21$ & 36.75 \\
+\midrule
+Cytology & Balanced & $71.98\!\pm\!1.70$ & $71.72\!\pm\!1.63$ & 36.57 \\
+ & Dirichlet 0.3 & $68.75\!\pm\!0.62$ & $67.75\!\pm\!0.43$ & 36.57 \\
+\midrule
+MRI & Balanced & $52.60\!\pm\!0.84$ & $43.44\!\pm\!7.97$ & 36.51 \\
+ & Dirichlet 0.3 & $54.09\!\pm\!1.38$ & $36.22\!\pm\!1.02$ & 36.51 \\
+\bottomrule
+\end{tabular}
+\end{table}

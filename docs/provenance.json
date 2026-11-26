@@ -1,0 +1,12 @@
+{
+  "source_filename": "CISIS_poate_.pdf",
+  "source_sha256": "b04844f117a24a4bb7c82389ed47f7e8a43d84bbc16470a18150240c55ffeb4f",
+  "source_pages": 16,
+  "reconstruction_authorized": true,
+  "metadata_confirmed_by_user": true,
+  "aina_template_url": "https://voyager.ce.fit.ac.jp/conf/aina/2027/public/For-the-authors-LECTURE-NOTES-TEMPLATES.zip",
+  "aina_template_sha256": "2b08d506f35835b1da35af5345feefaaabe95987306ccdb740e5d64c452f0dd1",
+  "llncs_source_url": "https://mirrors.ctan.org/macros/latex/contrib/llncs.zip",
+  "llncs_version": "2.26",
+  "llncs_archive_sha256": "932940fb23574fbc8c61afe6094e2debe0955e1bc6f971f734f3cb4de5d1167a"
+}

@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 19,
+  "epoch": 20,
+  "mode": "ce",
+  "domain": "histology",
+  "validation_macro_f1": 0.817015460144543,
+  "complete": true,
+  "train_seconds": 89.46900470007677,
+  "checkpoint_sha256": "1e1d2803f0c08536d247fd315c70c7c57e17b2e9825257c0ccfc6da53276942d",
+  "state_tensor_bytes": 127776
+}

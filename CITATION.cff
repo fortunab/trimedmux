@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this implementation, cite this software and the original datasets. The manuscript is a prepared contribution, not an accepted publication."
+title: "TriMed-Mux: Reproducible Routing and Distillation for Frugal Medical Imaging"
+type: software
+version: 1.0.0
+date-released: 2026-11-26
+authors:
+  - family-names: Babuc
+    given-names: Diogen
+    orcid: "https://orcid.org/0009-0000-5126-6480"
+    affiliation: "Faculty of Computer Science, West University of Timișoara"
+  - family-names: Fortiș
+    given-names: Teodor-Florin
+    orcid: "https://orcid.org/0000-0002-3143-8908"
+    affiliation: "Faculty of Computer Science, West University of Timișoara"
+license: MIT
+keywords:
+  - knowledge distillation
+  - medical image classification
+  - domain routing
+  - federated learning
+  - reproducibility

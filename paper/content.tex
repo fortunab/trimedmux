@@ -1,0 +1,127 @@
+\begin{abstract}
+Serving several medical imaging tasks on a constrained device requires explicit control over model size, routing, and incompatible label spaces. We present \method{}, a reproducible bank of split-mixer students trained from independent residual teachers. Histology, cervical cytology, and two-dimensional brain MRI retain separate heads; a small router activates one student per input. We compare centralized learning, distillation ablations, a shared encoder, and federated simulations on three public datasets. Across three training seeds, distilled students achieve \HistAcc{}, \CytoAcc{}, and \MriAcc{} mean image-level accuracy. They use approximately \ParameterRatio{} times fewer parameters per task, while full distillation lowers accuracy relative to label-only students and routed CPU inference is slower than the teachers. At $\epsilon=0.03$, ten-step PGD reduces mean accuracy to at most \MaxPgdAcc{}. The artifact supports auditable efficiency trade-offs, with conclusions restricted to the defined image-level benchmarks.
+\par{\raggedright\keywords{medical imaging, domain routing, distillation, federated learning, reproducibility}\par}
+\end{abstract}
+
+\section{Introduction}
+Medical image services may need to support several unrelated tasks while sharing a deployment environment. Colorectal histology, cervical cytology, and brain MRI differ in appearance, acquisition, and label semantics. Maintaining three large networks increases storage and update payloads. Combining task-specific outputs also requires an explicit definition of their different label spaces. Conditional execution offers one practical design: first identify the image domain, then run the relevant compact specialist.
+
+Mixture-of-experts systems allocate computation through a gate~\cite{shazeer2017}, and knowledge distillation transfers a teacher's predictive distribution to a smaller student~\cite{hinton2015}. Neither mechanism alone guarantees better accuracy or robustness. A router can identify acquisition style without learning transferable clinical features; an imperfect teacher can transmit errors; and distributed optimization can degrade under heterogeneous client data~\cite{kairouz2021}. These effects require separate controls.
+
+We present \method{} as a fully specified, factorized training and inference pipeline. Its contribution is an auditable integration and evaluation of domain routing, compact experts, distillation, and federated optimization, rather than a new distillation or aggregation algorithm. All numerical claims are derived from the accompanying experiment artifacts. We ask: (i) how much utility is retained by compact students; (ii) whether logit and feature distillation help relative to identical students trained on labels; (iii) how domain routing affects correctness and execution cost; and (iv) how balanced and label-skewed federated partitions affect the same students. Adversarial evaluation tests whether compact routing provides protection against input perturbations.
+
+\section{Related Work and Scope}
+Distillation~\cite{hinton2015} supplies softened class targets, while task-specific medical architectures can encode useful domain priors; Bionnica is one example for colorectal analysis~\cite{babuc2025}. Here, the reference teachers are independently trained residual CNNs defined in Sect.~\ref{sec:models}, without external pretraining or reuse of those task-specific architectures. Teacher capacity is a reference condition, not a mathematical upper bound on student performance.
+
+Depthwise convolutions~\cite{howard2017}, grouped pointwise convolutions, and channel shuffling~\cite{zhang2018} reduce arithmetic and parameter costs. Our split-mixer combines these established operations. Its resource budget is fixed by architecture: we do not claim learned pruning, quantization, low-rank adaptation, or an optimized energy penalty. A fixed parameter count would be constant with respect to ordinary weight optimization.
+
+Federated averaging aggregates locally trained models by sample count~\cite{mcmahan2017}. Heterogeneity, update leakage, and communication overhead remain distinct concerns~\cite{kairouz2021}. We simulate optimization over public data after centralized teacher pretraining. The experiment is not a deployed hospital federation and provides neither differential privacy nor secure aggregation. Similarly, FGSM~\cite{goodfellow2015} and projected gradient descent (PGD)~\cite{madry2018} are empirical stress tests, not robustness certificates.
+
+\section{Method}
+\subsection{Typed Domain Routing}
+Let $d\in\{1,2,3\}$ identify histology, cytology, or MRI, and let the corresponding class counts be $C_d\in\{8,5,4\}$. Each input is one image with one domain-specific target $(d,y)$. The datasets are unpaired: there is no patient correspondence across modalities and no cross-modal attention or feature fusion.
+
+A router produces $r(x)=\operatorname{softmax}(g(x))$. Student $S_d$ defines $p_d(c\mid x)$ over its own labels. The valid joint prediction space is the disjoint union
+\begin{equation}
+ \mathcal{Y}=\bigcup_{d=1}^{3}\{d\}\times\{1,\ldots,C_d\},\qquad
+ q(d,c\mid x)=r_d(x)p_d(c\mid x).
+ \label{eq:joint}
+\end{equation}
+Equation~\ref{eq:joint} avoids adding class probabilities with incompatible meanings. Deployment uses hard top-one dispatch:
+\begin{equation}
+ \hat d=\arg\max_d r_d(x),\qquad \hat y=\arg\max_c p_{\hat d}(c\mid x).
+ \label{eq:dispatch}
+\end{equation}
+Only the selected expert runs for each image. Router and expert correctness are both required for a correct routed prediction. We also report expert performance with the true domain supplied, isolating compression from routing. When acquisition metadata already identifies the domain, this oracle dispatch is the appropriate simpler operating mode.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\small, box/.style={draw,rounded corners,align=center,minimum height=8mm,text width=31mm}, >=Stealth]
+\node[box,fill=gray!10] (input) {One RGB image\\$64\times64$};
+\node[box,fill=blue!8,right=8mm of input] (router) {Image-domain\\router $r(x)$};
+\node[box,fill=green!10,right=8mm of router] (bank) {Activate one\\student $S_{\hat d}$};
+\node[box,fill=orange!10,below=9mm of bank] (output) {Domain and\\local class label};
+\node[box,fill=gray!10,below=9mm of input] (teacher) {Independent\\teacher $T_d$};
+\node[box,fill=blue!8,right=8mm of teacher] (loss) {Training only:\\CE + KL + feature loss};
+\draw[->] (input)--(router); \draw[->] (router)--(bank); \draw[->] (bank)--(output);
+\draw[->,dashed] (teacher)--(loss); \draw[->,dashed] (loss)--(bank);
+\end{tikzpicture}
+\caption{The implemented pipeline. Dashed connections are used only during training. Images from different datasets are not fused into a multimodal patient record.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Teachers, Students, and Router}\label{sec:models}
+All models consume RGB tensors in $[0,1]$. MRI is converted to RGB by channel replication where necessary. The teacher has a $4\times4$, stride-four stem with 32 channels, followed by three residual stages of widths 32, 64, and 128; transitions use stride-two $3\times3$ convolutions. Each stage contains two standard $3\times3$ convolutions in a residual block. Global average pooling yields a 128-dimensional embedding and a linear task head.
+
+The student stem has 16 channels and the same initial stride. Its three stages have widths 16, 32, and 64, with two split-mixer blocks per stage and stride-two $3\times3$ transitions. In each block, half the channels receive a depthwise $3\times3$ filter and half a depthwise $5\times5$ filter. Concatenation, normalization, GELU, a four-group pointwise convolution, channel shuffle, and a residual connection complete the block. A pooled 64-dimensional embedding feeds a linear domain-specific head. Group normalization~\cite{wu2018} with four groups avoids client-specific running batch statistics.
+
+The router uses a stride-four $4\times4$ convolution with eight channels, a stride-two depthwise $3\times3$ convolution, a pointwise projection to 16 channels, global pooling, and a three-class linear head. It is trained by domain-label cross-entropy. It learns dataset identity, not a clinical ontology, and has no rejection rule for unseen image types.
+
+\subsection{Distillation and Training Objective}
+For domain $d$, the teacher $T_d$ is first trained on that domain's training partition using class-weighted cross-entropy. For class $c$, the weight is $n_d/(C_dn_{dc})$, computed from training labels only. A frozen teacher supplies logits $z_T$ and features $h_T$ for the same augmented image seen by the student. The full student objective is
+\begin{align}
+ \mathcal L_d={}&(1-\alpha)\operatorname{CE}_w(y,z_S)
+ +\alpha\tau^2\operatorname{KL}\!\left(
+ \sigma(z_T/\tau)\,\Vert\,\sigma(z_S/\tau)\right) \notag\\
+ &+\beta\left\|\nu(A_dh_S)-\nu(h_T)\right\|_2^2,
+ \label{eq:loss}
+\end{align}
+where $\nu$ is unit-length normalization and $A_d:\mathbb{R}^{64}\to\mathbb{R}^{128}$ is a learned, bias-free projection. We fix $\alpha=0.5$, $\tau=3$, and $\beta=0.1$. The teacher receives no gradients. Projection matrices are discarded at inference. The label-only control uses weighted cross-entropy alone; the logit-only control sets $\beta=0$. The router and the three experts are trained separately, so the system has no unreported end-to-end joint optimization or shared expert features.
+
+\subsection{Federated Simulation}
+For each domain, five clients partition only its training samples. One control assigns class groups approximately evenly; the heterogeneous condition allocates source groups with class-wise Dirichlet proportions of concentration 0.3. Groups remain intact, and partitions are fixed across optimization seeds. All clients participate in 24 rounds, with one local epoch per round and a freshly initialized local AdamW optimizer. The server updates the student and training projector by
+\begin{equation}
+ \theta_d^{t+1}=\sum_{k=1}^{5}\frac{n_{kd}}{\sum_j n_{jd}}\theta_{kd}^{t+1}.
+\end{equation}
+Aggregation is performed separately within each domain, preventing unrelated task heads from being averaged. Frozen teachers, initialized centrally on the public training partitions, are available to every simulated client. The router is trained centrally once per seed and is excluded from federated traffic. These assumptions limit the experiment to optimization and payload accounting; they do not demonstrate a private teacher-training protocol.
+
+\section{Experimental Protocol}
+\subsection{Data and Leakage Controls}\label{sec:data}
+Kather-5000 contains 5,000 colorectal histology tiles in eight tissue classes~\cite{kather2016,katherdata}. These labels describe tissue appearance, not polyp premalignancy, and the images are not colonoscopic frames. SIPaKMeD contains 4,049 isolated cervical cells in five categories cropped from 966 source images~\cite{plissiti2018}. We use the publicly mirrored crop archive with original class and source-image identifiers retained. MRI uses the pinned Falah/Alzheimer\_MRI release~\cite{falah2023}: 6,400 two-dimensional images labeled mild, moderate, non-demented, or very mild. Class-imbalance handling is an established concern in Alzheimer's stage classification~\cite{afzal2019}; the present study evaluates only the specified 2D release.
+
+All images are converted to RGB and resized bilinearly to $64\times64$. Before splitting, SHA-256 hashes detect exact duplicates in the resulting model inputs. Conflicting domain/class labels for an identical input are excluded; remaining duplicates retain one representative, preferring the provider's MRI test partition. This removes \ExcludedImages{} records and leaves \TotalImages{} inputs. It does not detect all near-duplicate images or establish subject independence.
+
+Histology and cytology use approximately 60/20/20 train/validation/test allocation with split seed 2027. Cytology allocation is stratified by class and grouped by the source-image prefix, so related cell crops cannot cross partitions. Histology filenames contain ten numeric slide prefixes, but the background class occurs in only two of them. A three-way slide-disjoint split cannot cover all eight classes in every partition. We retain an eight-class image-level benchmark, preserve the inferred prefixes in the manifest, and explicitly do not claim slide independence. MRI keeps its provider test split after deduplication and divides the remaining provider training partition 75/25 by class. Patient identifiers are absent, so MRI results are image-level only. Table~\ref{tab:data} records the actual counts after these operations.
+\input{generated/data_table}
+
+\subsection{Controls and Optimization}
+We compare residual teachers, label-only students, logit-distilled students, fully distilled students, and a shared student encoder with three domain-specific heads. The shared model receives the true domain and interleaves domain-homogeneous training batches. It tests shared representation learning separately from the learned router. Federated variants use the full distillation objective on balanced and label-skewed client partitions.
+
+Teachers, centralized students, and the shared model train for 24 epochs; the router trains for ten. AdamW starts at $10^{-3}$ with weight decay $10^{-4}$, cosine learning-rate decay, and batch size 128. Microscopy augmentation uses horizontal/vertical flips and right-angle rotations. MRI and router training use horizontal flips only. Validation and test images receive no augmentation. Each checkpoint is selected solely by validation macro-F1, averaging the three domain scores for the shared model. We use optimization seeds 7, 19, and 43; student initializations and sampling generators are matched across centralized ablations. Dataset splits and federated client partitions do not change between seeds. Hyperparameters are fixed before test evaluation.
+
+\subsection{Metrics, Attacks, and Cost Accounting}
+We report accuracy, macro-F1, and macro one-versus-rest sensitivity and specificity. Mean and sample standard deviation summarize three optimization runs; this variation is not a confidence interval over patients. A routed prediction with a wrong domain counts as an error even if its local class number coincides with the true one.
+
+FGSM and ten-step, randomly initialized PGD use an $\ell_\infty$ radius of 0.03 on the resized $[0,1]$ RGB input. PGD step size is 0.0075 with one restart. Every perturbation is projected onto the allowed pixel box and radius. Expert attacks maximize task cross-entropy. Routed attacks maximize $-\log q(d,y\mid x)$ from Eq.~\ref{eq:joint}, differentiating through the router and true-domain expert; final predictions use hard dispatch. This smooth-surrogate attack is a limited adaptive test, not an exhaustive attack on a discontinuous router. We apply no adversarial training.
+
+Parameter counts distinguish active weights from the complete resident bank. Multiply-accumulates (MACs) count convolution and linear layers only; activations, normalization, and dispatch are excluded. Experiments use an AMD Ryzen 7 4800H CPU with eight physical cores and 16 logical processors. Latency uses one thread, batch one, 30 warm-up calls, and 200 timed calls, excluding decoding and resizing. Training uses four threads per run. Federated payloads count transmitted FP32 student and projector tensors in both directions over all 24 rounds. Transport framing, optimizer state, teacher distribution, router training, and encryption overhead are excluded. A teacher-sized payload comparison is an arithmetic reference, not a measured teacher-federation experiment.
+
+\section{Results}
+\input{generated/results_text}
+\input{generated/clean_table}
+\input{generated/attack_table}
+\input{generated/federated_table}
+\input{generated/resource_table}
+
+\section{Discussion and Limitations}
+\method{} provides a modular service over three task-specific label spaces. Successful domain recognition primarily demonstrates that these datasets are visually separable. It does not show transfer of medical knowledge across modalities. The shared-encoder control is the only evaluated architecture that shares diagnostic features across domains, and its performance must be assessed on its own terms.
+
+The experimental unit is an image. Source-image grouping reduces one known cytology leakage mechanism, but it is not patient-level grouping; several fields could still originate from one slide or patient. Histology slide independence and MRI subject independence cannot be verified from the available metadata. The MRI provenance is limited to its public release, and its small minority class makes macro metrics sensitive to a few decisions. Consequently, absolute accuracies should not be compared with studies using other splits, resolutions, cohorts, or pretrained backbones.
+
+The lightweight operating point is deliberately constrained: no ImageNet pretraining, external clinical cohort, hyperparameter search, uncertainty calibration, or prospective validation is included. Teachers can underperform students, and distillation may help one dataset while hurting another. A supervised image router cannot identify an unknown modality safely; a production system would need metadata checks, rejection, and domain-specific validation.
+
+The federated experiment models label skew at a single machine. It does not reproduce scanner, hospital, demographic, or network heterogeneity. Centralized teacher access is an additional assumption, and model updates may reveal information. Smaller payloads and local optimization therefore support no formal privacy claim. Finally, attack outcomes are conditional on the selected pixel budget and optimization method. A single PGD restart and a smooth routing surrogate cannot certify robustness or exclude gradient-masking effects.
+
+\section{Conclusion}
+We have presented a fully specified and executable domain-routing system with compact students, independent teachers, distillation ablations, and a federated simulation. The empirical conclusions are restricted to measurements from three public image benchmarks. The accompanying manifests, prediction files, histories, and generated tables make both favorable and unfavorable outcomes traceable. Further claims about clinical utility, inter-hospital transfer, privacy, or adversarial security require additional data and experiments.
+
+\subsubsection*{Data and Code Availability}
+Public data sources are cited in Sect.~\ref{sec:data}. The accompanying reproducibility artifact contains the implementation, pinned download hashes, data and client manifests, predictions, checkpoint metadata, and code to regenerate every numerical table and figure.
+
+\ifllncsvariant\begin{credits}\fi
+\subsubsection*{Acknowledgments}
+This research was partially supported by ``Romanian Hub for Artificial Intelligence -- HRIA'', programme PCIDIF/\allowbreak709/\allowbreak PCIDIF\_P4/\allowbreak OP1/\allowbreak RSO1.6/\allowbreak PCIDIF\_A12, Action 4.1, MySMIS 351416. AI-assisted tools supported implementation and manuscript preparation; the accompanying scripts produced the reported measurements.
+
+\subsubsection*{Disclosure of Interests}
+The authors declare no competing interests relevant to this work.
+\ifllncsvariant\end{credits}\fi

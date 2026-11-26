@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 1043,
+  "epoch": 22,
+  "mode": "fullkd",
+  "domain": "cytology",
+  "validation_macro_f1": 0.8302446439257221,
+  "complete": true,
+  "train_seconds": 100.39469620003365,
+  "checkpoint_sha256": "781abfc880c7da821dd88a1de83ddb47210592bd7b6ff7b461777e71e1a1800e",
+  "state_tensor_bytes": 126996
+}

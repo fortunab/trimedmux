@@ -1,0 +1,19 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 43,
+  "round": 23,
+  "mode": "fedkd",
+  "domain": "histology",
+  "complete": true,
+  "train_seconds": 133.13546120002866,
+  "communication_bytes": 38530560,
+  "client_sizes": [
+    262,
+    603,
+    804,
+    739,
+    592
+  ],
+  "checkpoint_sha256": "56bdf066721cdd1b8fb831c0f9ee9a3bf60ce64ddda1265ad53f52a5627e034a",
+  "state_tensor_bytes": 160544
+}

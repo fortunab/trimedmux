@@ -1,0 +1,11 @@
+{
+  "cpu_name": "AMD Ryzen 7 4800H with Radeon Graphics",
+  "processor_identifier": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "physical_cores": 8,
+  "logical_processors": 16,
+  "ram_bytes_exposed": 16505966592,
+  "training_threads_per_run": 4,
+  "inference_timing_threads": 1,
+  "training_device": "cpu",
+  "timing_batch_size": 1
+}

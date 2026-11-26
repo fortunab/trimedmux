@@ -1,0 +1,27 @@
+protocol: trimed-mux-reconstruction-v1
+image_size: 64
+split_seed: 2027
+seeds: [7, 19, 43]
+device: cpu
+threads: 4
+batch_size: 128
+teacher_epochs: 24
+student_epochs: 24
+router_epochs: 10
+learning_rate: 0.001
+weight_decay: 0.0001
+temperature: 3.0
+kd_alpha: 0.5
+feature_beta: 0.1
+federation:
+  clients: 5
+  rounds: 24
+  local_epochs: 1
+  dirichlet_alpha: 0.3
+  partition_seed: 2027
+attacks:
+  epsilon: 0.03
+  pgd_steps: 10
+  pgd_step_size: 0.0075
+  pgd_restarts: 1
+  batch_size: 128

@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 2007,
+  "epoch": 23,
+  "mode": "ce",
+  "domain": "mri",
+  "validation_macro_f1": 0.7635901052270504,
+  "complete": true,
+  "train_seconds": 114.77742389997002,
+  "checkpoint_sha256": "a1532125f7a6e0720074d3a6ddd43a1396a19e6e363a2fdd91097f71edc08311",
+  "state_tensor_bytes": 126736
+}

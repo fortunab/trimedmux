@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 12043,
+  "epoch": 21,
+  "mode": "teacher",
+  "domain": "mri",
+  "validation_macro_f1": 0.5861363474364876,
+  "complete": true,
+  "train_seconds": 163.2642840000335,
+  "checkpoint_sha256": "50e60fd9dc727e808ec7042523ddd4831233ac9056dc91beed9addc06c56aa07",
+  "state_tensor_bytes": 1930512
+}

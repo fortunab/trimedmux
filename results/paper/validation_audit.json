@@ -1,0 +1,1751 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seeds": [
+    7,
+    19,
+    43
+  ],
+  "metric_checks": [
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 7,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 19,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "histology",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 1000,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "cytology",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 815,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "teacher",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "ce",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "logitkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fullkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fedkd",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "fediid",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "shared",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "clean",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "fgsm",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    },
+    {
+      "seed": 43,
+      "domain": "mri",
+      "mode": "routed",
+      "attack": "pgd",
+      "predictions": 1280,
+      "metrics_recomputed": true
+    }
+  ],
+  "all_prediction_metrics_match": true,
+  "condition_count": 216,
+  "report_generator_sha256": "7c88f8ffbc0564a3fde880805bb5432cb484296687d283603fd4f0bbc6901f2f",
+  "input_manifest_sha256": "fc33db954501b939a589a718027e2fd523b6ccc09ac6f600e78202cb2b40cf54",
+  "generated_files": {
+    "attack_table.tex": "1c9a18afee9697d3369bf2f9bf5464fea65d82f574e059dac0cd7ab6c0a0648a",
+    "clean_table.tex": "42e14249327977530d33b934b1080242faebaa5d21ac73c98ad40544d05fcbba",
+    "data_table.tex": "90891a967376e486bafd99fd9ba8dabb5773cd1f7f79353f72993b55ae38746d",
+    "federated_table.tex": "5e5966634babf6f26c716282fa615765574d577ad81ade21b740c6df388a57f9",
+    "numbers.tex": "2e8cff9efc5dbc52ea015e4ba2c90b9d563bfdf3e37b389bae7734f73c3a5bd9",
+    "resource_table.tex": "71f67da91e6c4d855f2e35ccfd64dfc395d323b1136354fc303bda61471d7267",
+    "results_text.tex": "c96e643da7309bb770a98b0f1af46b5cbfd6f17c326065e3cc45c9c6ea256aab"
+  }
+}

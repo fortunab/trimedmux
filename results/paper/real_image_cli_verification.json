@@ -1,0 +1,48 @@
+{
+  "method": "CLI, original public image bytes, RGB conversion and bilinear resize, one CPU thread",
+  "examples": [
+    {
+      "row": 4,
+      "domain": "histology",
+      "source_uid": "Kather_texture_2016_image_tiles_5000/01_TUMOR/10142_CRC-Prim-HE-09_025.tif_Row_151_Col_151.tif",
+      "prediction": {
+        "domain": "histology",
+        "class": "01_TUMOR",
+        "router_probability": 0.9918939471244812,
+        "class_probability": 0.7793400883674622,
+        "seed": 7,
+        "use": "research benchmark inspection; no clinical validation or OOD rejection"
+      },
+      "matched_reference": true
+    },
+    {
+      "row": 5030,
+      "domain": "cytology",
+      "source_uid": "sipakmed_5/abnormal_Dyskeratotic/005_01.bmp",
+      "prediction": {
+        "domain": "cytology",
+        "class": "Dyskeratotic",
+        "router_probability": 0.9444775581359863,
+        "class_probability": 0.9857165813446045,
+        "seed": 7,
+        "use": "research benchmark inspection; no clinical validation or OOD rejection"
+      },
+      "matched_reference": true
+    },
+    {
+      "row": 14169,
+      "domain": "mri",
+      "source_uid": "test:00000",
+      "prediction": {
+        "domain": "mri",
+        "class": "Very_Mild_Demented",
+        "router_probability": 0.9840981364250183,
+        "class_probability": 0.430330753326416,
+        "seed": 7,
+        "use": "research benchmark inspection; no clinical validation or OOD rejection"
+      },
+      "matched_reference": true
+    }
+  ],
+  "all_passed": true
+}

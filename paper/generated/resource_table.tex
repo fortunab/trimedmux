@@ -1,0 +1,17 @@
+% Generated from checked measurement files. Do not edit numbers manually.
+\begin{table}[t]
+\centering
+\caption{Inference costs measured with protocol seed 7. T: teacher; S: full-KD student; R: router plus one student. Parameters are thousands, MACs are millions, and latency is median milliseconds on one CPU thread, batch one. Preprocessing is excluded.}
+\label{tab:resources}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+& \multicolumn{2}{c}{Parameters (k)} & \multicolumn{3}{c}{MACs (M)} & \multicolumn{2}{c}{Latency (ms)} \\
+Domain & T & S & T & S & R & T & R \\
+\midrule
+Histology & 483.14 & 31.94 & 16.91 & 1.13 & 1.24 & 2.31 & 4.46 \\
+Cytology & 482.76 & 31.75 & 16.91 & 1.13 & 1.24 & 2.13 & 4.54 \\
+MRI & 482.63 & 31.68 & 16.91 & 1.13 & 1.24 & 2.32 & 4.48 \\
+\bottomrule
+\end{tabular}
+\end{table}

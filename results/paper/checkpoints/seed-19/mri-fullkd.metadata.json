@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 2019,
+  "epoch": 21,
+  "mode": "fullkd",
+  "domain": "mri",
+  "validation_macro_f1": 0.6699723510020514,
+  "complete": true,
+  "train_seconds": 152.0077040999895,
+  "checkpoint_sha256": "3dc2755c812be3b3ab8c9fd48493674223c0acb887b09057c5384f647493b7ff",
+  "state_tensor_bytes": 126736
+}

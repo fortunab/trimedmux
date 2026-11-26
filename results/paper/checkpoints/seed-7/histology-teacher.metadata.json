@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 10007,
+  "epoch": 24,
+  "mode": "teacher",
+  "domain": "histology",
+  "validation_macro_f1": 0.7886738080300191,
+  "complete": true,
+  "train_seconds": 131.21328809997067,
+  "checkpoint_sha256": "fa9848e06f13a97ff7ee98969e8295e43d058fe2ada9343608e56eff40e5ea7a",
+  "state_tensor_bytes": 1932576
+}

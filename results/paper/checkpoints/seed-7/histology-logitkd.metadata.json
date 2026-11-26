@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 7,
+  "epoch": 24,
+  "mode": "logitkd",
+  "domain": "histology",
+  "validation_macro_f1": 0.7923375409197142,
+  "complete": true,
+  "train_seconds": 129.17043759999797,
+  "checkpoint_sha256": "bb7429501a4d4a3189ffd731a10a1ffc34f466adb6fd9b0b4750d85ad5e6ec41",
+  "state_tensor_bytes": 127776
+}

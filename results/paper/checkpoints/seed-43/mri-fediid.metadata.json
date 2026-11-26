@@ -1,0 +1,19 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 43,
+  "round": 18,
+  "mode": "fediid",
+  "domain": "mri",
+  "complete": true,
+  "train_seconds": 156.62852070003282,
+  "communication_bytes": 38280960,
+  "client_sizes": [
+    768,
+    767,
+    768,
+    768,
+    769
+  ],
+  "checkpoint_sha256": "1bc4ea8c98496fbb208ff0fe73afe761844aec2a021ddf6dc5d77b9b5b7ab31c",
+  "state_tensor_bytes": 159504
+}

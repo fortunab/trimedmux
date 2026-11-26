@@ -1,0 +1,125 @@
+{
+  "variants": {
+    "main": {
+      "pages": 11,
+      "abstract_words": 136,
+      "all_fonts_embedded": true,
+      "fonts": {
+        "/IHAIZV+LMRoman12-Bold": true,
+        "/BZIVMZ+LMRoman10-Regular": true,
+        "/IXFAWU+CMMI7": true,
+        "/TQTHRL+LMRoman7-Regular": true,
+        "/YEUUOC+LMRoman9-Regular": true,
+        "/AKHCZK+LMRoman6-Regular": true,
+        "/VDVGTR+LMMono9-Regular": true,
+        "/CAFSZL+LMRoman9-Bold": true,
+        "/DDIEWW+CMMI9": true,
+        "/FKPJSN+CMR9": true,
+        "/PVTTLK+CMMI6": true,
+        "/JAGKKY+LMRoman10-Bold": true,
+        "/NOMARO+CMMI10": true,
+        "/KPXLOM+CMSY10": true,
+        "/UTACNV+CMR10": true,
+        "/FZDNHS+CMSY9": true,
+        "/DZGKAF+CMR6": true,
+        "/GJMHKB+CMR7": true,
+        "/NITCSQ+CMEX10": true,
+        "/UBBQTN+MSBM10": true,
+        "/LPOGEQ+CMSY7": true,
+        "/GKNEAB+DejaVuSans": true
+      },
+      "no_overfull_or_undefined_references": true,
+      "page_image_sha256": {
+        "page-01.png": "07e21be51a1e1a5dcc4d8f6b6989f598c2d920343980d565a22b449b8ec2d1d6",
+        "page-02.png": "6f60a835f636c6beacf3a11fd8334dce4f56d7dd9b0daa1aa8fe23d75673d47f",
+        "page-03.png": "292442b8a4235f7ba5d733e1d85affa93ff79b62f68d51b90c6c7b2a0e8fa666",
+        "page-04.png": "8780c1ccf02138137c0fb9d481b06ca929600ed67ffebd8c912724a6ff9743f8",
+        "page-05.png": "1e695adb7f3db781dae0dc646d1e4a26c4ea8ec7c8955c45a876ab7519c34b46",
+        "page-06.png": "8f71d653f4a48303a98a954481cc53e0ff1e47a2bed6df510b16adee329c7e22",
+        "page-07.png": "81bef2807b46f9b36814a02cb00e1d6cab77fc32537709894495cf26d5ea5371",
+        "page-08.png": "5f043707adbe2078b373d3385e2b428103bf61f343a927cf2fdf5ba825f4254b",
+        "page-09.png": "eb58fc6192204e1533401a98721366b9ae0bbb98f1c1e4a3b32dd6e6741e2c9c",
+        "page-10.png": "1b513a7cce3b38bfc42414a53ceb6e20cddbc442dba2a5ae7c257eb9ed84b2a7",
+        "page-11.png": "a58f17e005d3afa229bd90bc45c0661bbea28ea01c6a4005fe9df48c0ed6d997"
+      },
+      "pdf_sha256": "96ffa54d7dcb4655606c8c0183b2f977bcdb8b91a41f0b1e674a831162e40b93"
+    },
+    "aina": {
+      "pages": 11,
+      "abstract_words": 136,
+      "all_fonts_embedded": true,
+      "fonts": {
+        "/IHAIZV+LMRoman12-Bold": true,
+        "/BZIVMZ+LMRoman10-Regular": true,
+        "/IXFAWU+CMMI7": true,
+        "/TQTHRL+LMRoman7-Regular": true,
+        "/YEUUOC+LMRoman9-Regular": true,
+        "/AKHCZK+LMRoman6-Regular": true,
+        "/VDVGTR+LMMono9-Regular": true,
+        "/CAFSZL+LMRoman9-Bold": true,
+        "/DDIEWW+CMMI9": true,
+        "/FKPJSN+CMR9": true,
+        "/PVTTLK+CMMI6": true,
+        "/JAGKKY+LMRoman10-Bold": true,
+        "/NOMARO+CMMI10": true,
+        "/KPXLOM+CMSY10": true,
+        "/UTACNV+CMR10": true,
+        "/FZDNHS+CMSY9": true,
+        "/DZGKAF+CMR6": true,
+        "/GJMHKB+CMR7": true,
+        "/NITCSQ+CMEX10": true,
+        "/UBBQTN+MSBM10": true,
+        "/LPOGEQ+CMSY7": true,
+        "/GKNEAB+DejaVuSans": true
+      },
+      "no_overfull_or_undefined_references": true,
+      "page_image_sha256": {
+        "page-01.png": "3ebdd478a4c062b3f418e2e706b6f44ff65ab679d9c30f6a34686ba66f43d37a",
+        "page-02.png": "6f60a835f636c6beacf3a11fd8334dce4f56d7dd9b0daa1aa8fe23d75673d47f",
+        "page-03.png": "292442b8a4235f7ba5d733e1d85affa93ff79b62f68d51b90c6c7b2a0e8fa666",
+        "page-04.png": "8780c1ccf02138137c0fb9d481b06ca929600ed67ffebd8c912724a6ff9743f8",
+        "page-05.png": "1e695adb7f3db781dae0dc646d1e4a26c4ea8ec7c8955c45a876ab7519c34b46",
+        "page-06.png": "8f71d653f4a48303a98a954481cc53e0ff1e47a2bed6df510b16adee329c7e22",
+        "page-07.png": "81bef2807b46f9b36814a02cb00e1d6cab77fc32537709894495cf26d5ea5371",
+        "page-08.png": "5f043707adbe2078b373d3385e2b428103bf61f343a927cf2fdf5ba825f4254b",
+        "page-09.png": "eb58fc6192204e1533401a98721366b9ae0bbb98f1c1e4a3b32dd6e6741e2c9c",
+        "page-10.png": "da2a95b3acff5ab13a5ce2c17c4ca58a29b5e424f1d4e0592b0994d85678690d",
+        "page-11.png": "0a284867dc21f03de22302d141f90a4536fe84e5380438efcfb961707fef8256"
+      },
+      "pdf_sha256": "a467f1c71f519e87c5dc6e12e9bc2599d82750a4215b4b1f46dfe267da522b70"
+    }
+  },
+  "pixel_identical_pages_between_variants": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "visual_review_passed": true,
+  "visual_review": {
+    "main_directly_inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "aina_directly_inspected_pages": [
+      1,
+      10,
+      11
+    ],
+    "aina_other_pages": "2-9 are pixel-identical to inspected main pages",
+    "outcome": "No clipping, overlap, unreadable tables, or broken diacritics in final renders"
+  }
+}

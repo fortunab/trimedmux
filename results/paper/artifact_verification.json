@@ -1,0 +1,25 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "samples": 15449,
+  "seeds": [
+    7,
+    19,
+    43
+  ],
+  "raw_images_required": false,
+  "binary_weights_checked": true,
+  "pdfs_checked": true,
+  "compact_bank": {
+    "file": "trimed_mux_seed7.pt",
+    "sha256": "5d66338d129bdc9ae25cce3b448525d41c4d513dd3a15ec302474ee603f11d7c",
+    "parameters": 96076,
+    "seed": 7
+  },
+  "pdf_pages": {
+    "main.pdf": 11,
+    "aina.pdf": 11
+  },
+  "model_runs": 60,
+  "prediction_groups": 216,
+  "passed": true
+}

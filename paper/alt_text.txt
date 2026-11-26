@@ -1,0 +1,17 @@
+Figure 1. TriMed-Mux pipeline.
+One 64 by 64 RGB image enters a small domain router, which selects exactly one
+student expert. The selected expert returns a class in its own label space.
+Histology has eight classes, cytology five, and MRI four. Dashed training-only
+connections show an independent teacher supervising the student through
+cross-entropy, logit distillation, and feature matching. The three datasets are
+not fused into a patient-level multimodal record.
+
+Figure 2. Measured clean and attacked accuracy.
+Three panels show histology, cytology, and MRI. Each panel compares the teacher,
+label-only student, fully distilled student, and hard-routed distilled bank on
+clean images, FGSM-perturbed images, and ten-step PGD-perturbed images. All
+attacks use a resized-pixel infinity-norm radius of 0.03. Curves have distinct
+markers and line styles as well as colors. The vertical scale is accuracy from
+zero to 100 percent. Error bars show sample standard deviation across three
+optimization seeds on the same fixed data split, not patient-level uncertainty.
+Exact numerical values appear in the adjacent editable result tables.

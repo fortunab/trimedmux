@@ -1,0 +1,12 @@
+{
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "seed": 2019,
+  "epoch": 21,
+  "mode": "logitkd",
+  "domain": "mri",
+  "validation_macro_f1": 0.664727299706337,
+  "complete": true,
+  "train_seconds": 152.97603170003276,
+  "checkpoint_sha256": "d6f1c57fe3b987a81b89c01963cdba678c0039bcf395f7891a41dd7183aae8f6",
+  "state_tensor_bytes": 126736
+}

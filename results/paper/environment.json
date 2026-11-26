@@ -1,0 +1,59 @@
+{
+  "python": "3.12.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "cpu_count": 16,
+  "torch": "2.13.0+cpu",
+  "numpy": "1.26.4",
+  "pandas": "3.0.5",
+  "device": "cpu",
+  "threads": 4,
+  "signature": "fc9ee45d1284a253a6d25f770d4a6652ea0b35e927b6714c6967c339e9ba6874",
+  "config": {
+    "protocol": "trimed-mux-reconstruction-v1",
+    "image_size": 64,
+    "split_seed": 2027,
+    "seeds": [
+      7,
+      19,
+      43
+    ],
+    "device": "cpu",
+    "threads": 4,
+    "batch_size": 128,
+    "teacher_epochs": 24,
+    "student_epochs": 24,
+    "router_epochs": 10,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "temperature": 3.0,
+    "kd_alpha": 0.5,
+    "feature_beta": 0.1,
+    "federation": {
+      "clients": 5,
+      "rounds": 24,
+      "local_epochs": 1,
+      "dirichlet_alpha": 0.3,
+      "partition_seed": 2027
+    },
+    "attacks": {
+      "epsilon": 0.03,
+      "pgd_steps": 10,
+      "pgd_step_size": 0.0075,
+      "pgd_restarts": 1,
+      "batch_size": 128
+    }
+  },
+  "source_hashes": {
+    "attacks.py": "1a34622dcb6535ce55d2025ea312ddaf1fd18a89c72c25a06cdb1f229b621cc7",
+    "cli.py": "a2d9d61ec5c0426cb6bd69ecec46d950a430413a1e1ba1d4ed64e62a9d709168",
+    "data.py": "0b779b5a0b8371f062c8bb827e90c7827b9cec0b01859b9b2965d4bd542ce1a0",
+    "evaluation.py": "1bad442d9e632a50aae0aec8d06b2ed27955b4be18471402559eae6ccf99e62c",
+    "federated.py": "840c60e2cf0409289cc144329f37530afe86f3291dd4318bc60ebdd4bf7fe0c4",
+    "models.py": "ab63e3701a93863ae8bbb81a481aa1c94cd8509cc94e44f3c1252d4ed6b1e026",
+    "objectives.py": "ac0aca8c4daa0761c9d23779448d2efa212d3d4c9a892d6cd9bd6ee9e65d1c94",
+    "reporting.py": "073122d370dc8e736f362cf10c9c6ff984db3392be66fa92254edec6452d601b",
+    "training.py": "214b05b3f3fa00931c3ddb419579ba3b3da666691cf95b34eb5743103ce386bd",
+    "__init__.py": "460d12d466342be7bddb0654d7c7d19ae89182553ef20984f8433d4293d4eddc"
+  }
+}

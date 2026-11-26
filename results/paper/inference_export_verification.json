@@ -1,0 +1,20 @@
+{
+  "model": "trimed_mux_seed7.pt",
+  "model_sha256": "5d66338d129bdc9ae25cce3b448525d41c4d513dd3a15ec302474ee603f11d7c",
+  "reference_predictions_sha256": "3024fd693cc022c375054b26a37260a45ed13d51c0704aed6050dc0040aa1502",
+  "manifest_sha256": "fc33db954501b939a589a718027e2fd523b6ccc09ac6f600e78202cb2b40cf54",
+  "threads": 4,
+  "checked_by_domain": {
+    "histology": 1000,
+    "cytology": 815,
+    "mri": 1280
+  },
+  "checked_images": 3095,
+  "expert_image_calls": [
+    996,
+    819,
+    1280
+  ],
+  "exactly_one_expert_per_image": true,
+  "all_reference_clean_predictions_matched": true
+}

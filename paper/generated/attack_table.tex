@@ -1,0 +1,27 @@
+% Generated from checked measurement files. Do not edit numbers manually.
+\begin{table}[t]
+\centering
+\caption{Accuracy under pixel-space attacks at $\epsilon=0.03$ (mean $\pm$ sample SD, three seeds). PGD uses ten steps, step size 0.0075, and one random restart. Routed full KD is attacked through the joint router--expert distribution and evaluated with hard dispatch.}
+\label{tab:attacks}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrr}
+\toprule
+Domain & Model & Clean & FGSM & PGD-10 \\
+\midrule
+Histology & Teacher & $82.37\!\pm\!2.48$ & $11.57\!\pm\!2.70$ & $0.83\!\pm\!0.95$ \\
+ & Student CE & $81.20\!\pm\!1.32$ & $6.00\!\pm\!2.01$ & $0.10\!\pm\!0.17$ \\
+ & Student + full KD & $80.10\!\pm\!2.92$ & $9.50\!\pm\!3.05$ & $0.43\!\pm\!0.75$ \\
+ & Routed full KD & $79.03\!\pm\!2.27$ & $8.17\!\pm\!1.55$ & $0.13\!\pm\!0.23$ \\
+\midrule
+Cytology & Teacher & $82.78\!\pm\!5.98$ & $12.23\!\pm\!5.17$ & $2.29\!\pm\!2.62$ \\
+ & Student CE & $83.89\!\pm\!0.39$ & $3.07\!\pm\!1.05$ & $0.00\!\pm\!0.00$ \\
+ & Student + full KD & $82.37\!\pm\!1.63$ & $3.93\!\pm\!0.32$ & $0.00\!\pm\!0.00$ \\
+ & Routed full KD & $81.39\!\pm\!1.98$ & $1.68\!\pm\!2.20$ & $0.00\!\pm\!0.00$ \\
+\midrule
+MRI & Teacher & $56.46\!\pm\!4.26$ & $0.34\!\pm\!0.05$ & $0.05\!\pm\!0.09$ \\
+ & Student CE & $70.78\!\pm\!2.30$ & $0.13\!\pm\!0.23$ & $0.00\!\pm\!0.00$ \\
+ & Student + full KD & $59.61\!\pm\!2.84$ & $0.10\!\pm\!0.18$ & $0.00\!\pm\!0.00$ \\
+ & Routed full KD & $59.61\!\pm\!2.84$ & $0.10\!\pm\!0.18$ & $0.00\!\pm\!0.00$ \\
+\bottomrule
+\end{tabular}
+\end{table}

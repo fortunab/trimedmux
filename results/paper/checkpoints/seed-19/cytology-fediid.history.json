@@ -1,0 +1,170 @@
+[
+  {
+    "round": 1,
+    "loss": 2.4712513583384412,
+    "validation_macro_f1": 0.2431528373593496,
+    "validation_accuracy": 0.34278668310727495,
+    "cumulative_bytes": 1597640
+  },
+  {
+    "round": 2,
+    "loss": 2.2515850165536766,
+    "validation_macro_f1": 0.42863134874742503,
+    "validation_accuracy": 0.4648581997533909,
+    "cumulative_bytes": 3195280
+  },
+  {
+    "round": 3,
+    "loss": 2.091017079166376,
+    "validation_macro_f1": 0.38060652809687856,
+    "validation_accuracy": 0.4155363748458693,
+    "cumulative_bytes": 4792920
+  },
+  {
+    "round": 4,
+    "loss": 1.8832324151406346,
+    "validation_macro_f1": 0.47260653658868124,
+    "validation_accuracy": 0.5080147965474723,
+    "cumulative_bytes": 6390560
+  },
+  {
+    "round": 5,
+    "loss": 1.7136785494508795,
+    "validation_macro_f1": 0.4789386362660838,
+    "validation_accuracy": 0.5043156596794082,
+    "cumulative_bytes": 7988200
+  },
+  {
+    "round": 6,
+    "loss": 1.5949677195964251,
+    "validation_macro_f1": 0.5675598746551298,
+    "validation_accuracy": 0.5955610357583231,
+    "cumulative_bytes": 9585840
+  },
+  {
+    "round": 7,
+    "loss": 1.5056409414179601,
+    "validation_macro_f1": 0.5571262669734964,
+    "validation_accuracy": 0.593094944512947,
+    "cumulative_bytes": 11183480
+  },
+  {
+    "round": 8,
+    "loss": 1.3675092232901351,
+    "validation_macro_f1": 0.616128317314708,
+    "validation_accuracy": 0.6448828606658447,
+    "cumulative_bytes": 12781120
+  },
+  {
+    "round": 9,
+    "loss": 1.294099339856326,
+    "validation_macro_f1": 0.5896002633850583,
+    "validation_accuracy": 0.6276202219482121,
+    "cumulative_bytes": 14378760
+  },
+  {
+    "round": 10,
+    "loss": 1.2147524423260754,
+    "validation_macro_f1": 0.6472754247144709,
+    "validation_accuracy": 0.6732429099876696,
+    "cumulative_bytes": 15976400
+  },
+  {
+    "round": 11,
+    "loss": 1.1419993249335862,
+    "validation_macro_f1": 0.6613235374543506,
+    "validation_accuracy": 0.6831072749691739,
+    "cumulative_bytes": 17574040
+  },
+  {
+    "round": 12,
+    "loss": 1.0617561968603855,
+    "validation_macro_f1": 0.7053921484025216,
+    "validation_accuracy": 0.7213316892725031,
+    "cumulative_bytes": 19171680
+  },
+  {
+    "round": 13,
+    "loss": 1.0139329370958372,
+    "validation_macro_f1": 0.7121490970112218,
+    "validation_accuracy": 0.7250308261405672,
+    "cumulative_bytes": 20769320
+  },
+  {
+    "round": 14,
+    "loss": 0.9571157337169828,
+    "validation_macro_f1": 0.7335436671903602,
+    "validation_accuracy": 0.7447595561035758,
+    "cumulative_bytes": 22366960
+  },
+  {
+    "round": 15,
+    "loss": 0.9016762856260293,
+    "validation_macro_f1": 0.7417945182971344,
+    "validation_accuracy": 0.750924784217016,
+    "cumulative_bytes": 23964600
+  },
+  {
+    "round": 16,
+    "loss": 0.8580418146202695,
+    "validation_macro_f1": 0.7612688814454154,
+    "validation_accuracy": 0.7694204685573366,
+    "cumulative_bytes": 25562240
+  },
+  {
+    "round": 17,
+    "loss": 0.8209262703550388,
+    "validation_macro_f1": 0.7680417446101286,
+    "validation_accuracy": 0.7743526510480888,
+    "cumulative_bytes": 27159880
+  },
+  {
+    "round": 18,
+    "loss": 0.7984772430586018,
+    "validation_macro_f1": 0.7684774878578489,
+    "validation_accuracy": 0.7743526510480888,
+    "cumulative_bytes": 28757520
+  },
+  {
+    "round": 19,
+    "loss": 0.774088262257082,
+    "validation_macro_f1": 0.7771715582789657,
+    "validation_accuracy": 0.781750924784217,
+    "cumulative_bytes": 30355160
+  },
+  {
+    "round": 20,
+    "loss": 0.7526514849237701,
+    "validation_macro_f1": 0.772124892881976,
+    "validation_accuracy": 0.7780517879161529,
+    "cumulative_bytes": 31952800
+  },
+  {
+    "round": 21,
+    "loss": 0.7415134047999443,
+    "validation_macro_f1": 0.7729029473704296,
+    "validation_accuracy": 0.7780517879161529,
+    "cumulative_bytes": 33550440
+  },
+  {
+    "round": 22,
+    "loss": 0.7376601922084023,
+    "validation_macro_f1": 0.7705001492954421,
+    "validation_accuracy": 0.7755856966707768,
+    "cumulative_bytes": 35148080
+  },
+  {
+    "round": 23,
+    "loss": 0.7328851864055519,
+    "validation_macro_f1": 0.7754684734615112,
+    "validation_accuracy": 0.7805178791615289,
+    "cumulative_bytes": 36745720
+  },
+  {
+    "round": 24,
+    "loss": 0.7302750671052559,
+    "validation_macro_f1": 0.7754801980265721,
+    "validation_accuracy": 0.7805178791615289,
+    "cumulative_bytes": 38343360
+  }
+]
